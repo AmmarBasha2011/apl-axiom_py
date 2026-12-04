@@ -1,0 +1,20 @@
+{
+  "name": "axiom_py",
+  "package": "axiom-py",
+  "version": "1.0.0",
+  "title": "مكتبة axiom_py — مكتبة axiom_py للغة APL للغة APL",
+  "description": "مكتبة axiom_py للغة APL. كلمات عربية للغة APL تلف حزمة axiom_py.",
+  "entry": "axiom_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "axiom-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "axiom_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-axiom_py"
+}
