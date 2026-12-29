@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة axiom_py للغة APL
 
 مكتبة axiom_py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `axiom_py`.
